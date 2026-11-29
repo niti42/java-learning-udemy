@@ -1,0 +1,7 @@
+# Compiled class files
+out/
+*.class
+
+# IntelliJ IDEA files
+.idea/
+*.iml
