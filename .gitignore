@@ -5,3 +5,6 @@ out/
 # IntelliJ IDEA files
 .idea/
 *.iml
+
+# Scratch file/rough work
+src/scratch.txt

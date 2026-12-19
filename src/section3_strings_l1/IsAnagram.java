@@ -14,7 +14,7 @@ public class IsAnagram {
         }
         HashMap<Character, Integer> map = new HashMap<>();
         for (char c : s1.toCharArray()) {
-            map.put(c, map.getOrDefault(c, 0) + 1);`git status`
+            map.put(c, map.getOrDefault(c, 0) + 1);
         }
         for  (char c : s2.toCharArray()) {
             int count = map.getOrDefault(c, 0);
