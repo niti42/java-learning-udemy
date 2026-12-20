@@ -18,8 +18,6 @@ public class LongestCommonPrefix {
     }
 
     public static void main(String[] args) {
-//        String[] input = {"dog", "dogfight", "dogged", "doggone", "doggo"};
-//        String[] input = {"leetcode","leet","leeds","leedscode"};
         String[][] inputs = {
                 {"leetcode", "leet"},
                 {"abc", ""},
@@ -32,7 +30,7 @@ public class LongestCommonPrefix {
 
         for (String[] input : inputs) {
             String output = longestCommonPrefix(input);
-            System.out.println(output);
+            System.out.println(java.util.Arrays.toString(input) + " -> \"" + output + "\"");;
         }
 
     }
